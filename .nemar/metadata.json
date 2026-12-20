@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "BigP3BCI Study N — 9x8 dry/wet electrode comparison (8 ALS subjects)",
-  "description": "This dataset is a derivative subset of the bigP3BCI collection (Study N). It contains 16-channel EEG recorded at 256 Hz from 8 participants with amyotrophic lateral sclerosis, who used a P300-based speller with a 9x8 character grid. Each participant completed two sessions comparing dry and wet electrodes. Target and non-target stimulus events are annotated with HED tags. The data support evaluation of P300 detection and BCI speller performance in a clinical population.",
-  "methods_description": "EEG was recorded with a g.USBamp amplifier (g.tec) from 16 channels at 256 Hz, using a standard 10-20 montage and a 60 Hz line frequency. Participants used a visual P300 speller with a 9x8 grid and online feedback. Each participant had two sessions, comparing dry and wet electrodes. Data are labeled as Target or NonTarget events, with a calibration-then-test evaluation scheme.",
+  "description": "This dataset contains EEG recordings from 8 participants with amyotrophic lateral sclerosis (ALS) performing a P300-based brain-computer interface speller task. It is Study N of the bigP3BCI collection and compares dry and wet electrodes with a 9x8 character grid across two sessions per subject. Data were recorded from 16 EEG channels at 256 Hz and annotated with HED tags for target and non-target stimuli.",
+  "methods_description": "EEG was recorded with a g.USBamp amplifier (g.tec) from 16 channels in a standard 10-20 montage at 256 Hz. Participants used a visual P300 speller with a 9x8 character grid and online feedback. Each subject completed two sessions, with calibration followed by testing.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -28,18 +28,15 @@
       "term": "P300"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "speller"
     },
     {
       "term": "Amyotrophic Lateral Sclerosis",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D000690"
-    },
-    {
-      "term": "speller"
     },
     {
       "term": "dry electrodes"
@@ -86,8 +83,9 @@
     ".json",
     ".md",
     ".tsv",
+    ".txt",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "497ae1203e166a8b5822880ad2193bd6ee2fc831533d78f363965869040d5625"
+  "source_hash": "e875b662f5418374db639e0c2a1cff01c83b49d09f093561830ba726c97f994a"
 }
